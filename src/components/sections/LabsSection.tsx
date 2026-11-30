@@ -72,7 +72,7 @@ const capabilities = [
   },
   {
     title: "Engineering",
-    body: "Python and custom logic for the parts a drag-and-drop tool can't safely express.",
+    body: "Python, Selenium, Playwright, Docker, Nginx, ngrok, and MongoDB — custom code and infrastructure for the parts a drag-and-drop tool can't safely express.",
   },
   {
     title: "Delivery",

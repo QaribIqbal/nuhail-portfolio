@@ -16,8 +16,8 @@ export const capabilityGroups = [
   },
   {
     label: "Engineering",
-    summary: "Custom logic for the parts a visual automation tool cannot safely express.",
-    skills: ["Python", "Custom code", "Web scraping", "Structured data processing"],
+    summary: "Custom code, data tooling, and infrastructure for the parts a visual automation tool cannot safely express.",
+    skills: ["Python", "Custom code", "Web scraping", "Selenium", "Playwright", "Docker", "Nginx", "ngrok", "MongoDB", "Structured data processing"],
   },
   {
     label: "Delivery",
