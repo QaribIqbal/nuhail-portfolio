@@ -157,12 +157,20 @@ const codeProjects: Project[] = [
       alt: "Article Hub n8n workflow — article generation with live research and image generation",
     },
   },
+  {
+    num: "06",
+    title: "Scraper-LLM-Extractor-Agent",
+    description:
+      "A Python web scraper with LLM extraction: fetch a URL, clean the page to readable text, and pull structured JSON out of it. Local extraction is tested end to end (7 tests passing); the LLM path is built and runs with an API key.",
+    tags: ["Python", "OpenAI API", "Web scraping"],
+    link: { label: "View project", href: "https://github.com/NuhailIqbal/Repo" },
+  },
 ];
 
 // Tier 3 — client builds, presented with the evidence level they actually have.
 const smallProjects: Project[] = [
   {
-    num: "06",
+    num: "07",
     title: "AI Lead Response for Real Estate",
     description: (
       <>
@@ -174,14 +182,14 @@ const smallProjects: Project[] = [
     tags: ["n8n", "OpenAI", "HubSpot", "CRM routing"],
   },
   {
-    num: "07",
+    num: "08",
     title: "E-commerce AI Support Agent",
     description:
       "Built on Make.com and a vector knowledge base, this agent resolves the majority of incoming tickets on its own and cut response time from 48 hours to under a minute.",
     tags: ["Make.com", "Pinecone", "Zendesk"],
   },
   {
-    num: "08",
+    num: "09",
     title: "Legal Document Extraction Pipeline",
     description: (
       <>
@@ -193,21 +201,21 @@ const smallProjects: Project[] = [
     tags: ["Python", "OpenAI API", "Salesforce"],
   },
   {
-    num: "09",
+    num: "10",
     title: "Agency Reporting Automation",
     description:
       "A scheduled workflow that reads structured client data, drafts account-specific updates, sends each report, and confirms delivery internally. No one has to remember report day again.",
     tags: ["Scheduled triggers", "Structured data", "Email delivery"],
   },
   {
-    num: "10",
+    num: "11",
     title: "WhatsApp Inquiry Assistant",
     description:
       "Handles what comes in at 11pm: FAQs, listing or inventory context, requirement capture, and escalation when it actually matters.",
     tags: ["WhatsApp API", "Conversational AI", "Escalation"],
   },
   {
-    num: "11",
+    num: "12",
     title: "Client Onboarding & Handoff",
     description:
       "Turns a closed deal into a fully set-up project: assets requested, owners assigned, CRM updated, team notified — automatically.",
@@ -305,14 +313,14 @@ export const LabsSection: React.FC = () => {
             }}
           >
             Three you can watch,
-            <br className="hidden sm:block" /> two you can read, six more in the lab.
+            <br className="hidden sm:block" /> three you can read, six more in the lab.
           </h2>
           <p
             className="text-[var(--text-muted)] text-base sm:text-lg max-w-xl mt-6 mb-12 leading-relaxed"
             style={revealStyle(gridHeaderVisible, 120)}
           >
-            Geo Dash, the VAPI voice agent and ChatBot Hub each have a recorded demo. LinkedIn DM Automation and
-            Article Hub are open source on GitHub — read the workflow, not just the pitch. The rest
+            Geo Dash, the VAPI voice agent and ChatBot Hub each have a recorded demo. LinkedIn DM Automation,
+            Article Hub and the scraper agent are open source on GitHub — read the code, not just the pitch. The rest
             are client builds, presented with the evidence level they actually have.
           </p>
         </div>

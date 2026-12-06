@@ -86,6 +86,16 @@ export const sourceLedger: readonly SourceLedgerEntry[] = [
     publicationNote: "Presented as a product demo; the public repo carries sample data only.",
   },
   {
+    id: "scraper-llm-extractor-agent",
+    statement:
+      "Scraper-LLM-Extractor-Agent is a Python web scraper with LLM extraction: it fetches a URL, cleans the page to readable text, and pulls structured JSON out of it. Local extraction is tested end to end; the LLM path is built and runs with an API key.",
+    evidenceKind: "demonstration",
+    sourceLabel: "Scraper-LLM-Extractor-Agent on GitHub",
+    sourceUrl: "https://github.com/NuhailIqbal/Repo",
+    publish: true,
+    publicationNote: "Presented as a product demo; the LLM extraction path is built and runs with an API key, not yet run against a live key.",
+  },
+  {
     id: "stack",
     statement:
       "The documented automation stack includes Make, n8n, Zapier, Airtable, APIs, and custom code.",
